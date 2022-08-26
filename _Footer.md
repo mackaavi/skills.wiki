@@ -47,3 +47,6 @@ port-channel load balance src-mac            #2.c
 spanning-tree mode mst          #3.a
 spanning-tree mst configuration
   instance 1 vlan 1-4094      
+
+
+# p2
